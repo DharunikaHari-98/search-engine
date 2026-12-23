@@ -1,0 +1,4 @@
+out/
+corpus/
+*.class
+.DS_Store
