@@ -20,8 +20,8 @@ It searches 31,719 passages from 40 public-domain books (Project Gutenberg, 38 M
 ## Run
 Needs Java 17+ (tested on 21).
 ```bash
-./build.sh                                   # compile + 18 tests
-./scripts/fetch-corpus.sh                    # downloads the books (needs internet)
+bash ./build.sh                                   # compile + 18 tests
+bash ./scripts/fetch-corpus.sh                    # downloads the books (needs internet)
 java -jar out/search-engine.jar index corpus out/books.idx
 java -jar out/search-engine.jar search out/books.idx '"white whale"'
 java -jar out/search-engine.jar serve out/books.idx      # http://127.0.0.1:8095

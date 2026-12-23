@@ -1,7 +1,7 @@
 FROM eclipse-temurin:21-jdk AS build
 WORKDIR /app
 COPY . .
-RUN ./build.sh && ./scripts/fetch-corpus.sh && java -Xmx2g -jar out/search-engine.jar index corpus out/books.idx
+RUN bash ./build.sh && bash ./scripts/fetch-corpus.sh && java -Xmx2g -jar out/search-engine.jar index corpus out/books.idx
 
 FROM eclipse-temurin:21-jre
 WORKDIR /app
